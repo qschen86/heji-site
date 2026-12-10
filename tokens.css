@@ -1,0 +1,77 @@
+/* 生成文件，勿手改。来源：.design/DESIGN.md 的 token 树（权威 design-md）。
+   适配器 css-v1 · DESIGN.md 摘要 0cb110a3b174。改规范请改 DESIGN.md 后重新生成：node scripts/design-md.mjs generate --app <appId> --write */
+:root {
+  --color-background: #f7f8fd;
+  --color-border: #e6e7ee;
+  --color-border-strong: #d3d5df;
+  --color-brand-blue: #4b6bff;
+  --color-brand-cyan: #00c8ff;
+  --color-brand-peach: #ff9e5e;
+  --color-brand-violet: #7b2fff;
+  --color-code-bg: #13141f;
+  --color-code-text: #e9ebff;
+  --color-on-primary: #ffffff;
+  --color-primary: #6c3bff;
+  --color-primary-soft: #efe9ff;
+  --color-success: #2f9e44;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f1f3fb;
+  --color-text: #13141f;
+  --color-text-muted: #555a70;
+  --radius-md: 22px;
+  --radius-pill: 999px;
+  --radius-sm: 14px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --type-body-font-family: -apple-system, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", system-ui, sans-serif;
+  --type-body-font-size: 16px;
+  --type-display-font-size: 60px;
+  --type-heading-font-size: 40px;
+  --type-heading-secondary-font-size: 18px;
+  --type-mono-font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --type-small-font-size: 13px;
+}
+:root[data-theme="dark"] {
+  --color-background: #0c0e18;
+  --color-border: #23273a;
+  --color-border-strong: #33384f;
+  --color-brand-blue: #6f8bff;
+  --color-brand-cyan: #36e0ff;
+  --color-brand-peach: #ffb27e;
+  --color-brand-violet: #9c6bff;
+  --color-code-bg: #05060c;
+  --color-code-text: #e9ebff;
+  --color-on-primary: #ffffff;
+  --color-primary: #9c7dff;
+  --color-primary-soft: #231d3d;
+  --color-success: #51cf66;
+  --color-surface: #151827;
+  --color-surface-alt: #1b1f31;
+  --color-text: #eef0fa;
+  --color-text-muted: #a3a8c3;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-background: #0c0e18;
+    --color-border: #23273a;
+    --color-border-strong: #33384f;
+    --color-brand-blue: #6f8bff;
+    --color-brand-cyan: #36e0ff;
+    --color-brand-peach: #ffb27e;
+    --color-brand-violet: #9c6bff;
+    --color-code-bg: #05060c;
+    --color-code-text: #e9ebff;
+    --color-on-primary: #ffffff;
+    --color-primary: #9c7dff;
+    --color-primary-soft: #231d3d;
+    --color-success: #51cf66;
+    --color-surface: #151827;
+    --color-surface-alt: #1b1f31;
+    --color-text: #eef0fa;
+    --color-text-muted: #a3a8c3;
+  }
+}

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Heji 合己 · 越用越合你心意的多 Agent 工作台</title>
+<meta name="description" content="合己把 Claude Code、Codex、Pi 等多个 Agent 聚合起来，帮你处理工作和生活里的事——不用懂代码。免费开源，装在你自己的 Mac 上。">
+<link rel="canonical" href="https://heji.pro/">
+<link rel="alternate" hreflang="zh-CN" href="https://heji.pro/">
+<link rel="alternate" hreflang="en" href="https://heji.pro/en/">
+<link rel="alternate" hreflang="x-default" href="https://heji.pro/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Heji 合己 · 越用越合你心意的多 Agent 工作台">
+<meta property="og:description" content="合己把 Claude Code、Codex、Pi 等多个 Agent 聚合起来，帮你处理工作和生活里的事——不用懂代码。免费开源，装在你自己的 Mac 上。">
+<meta property="og:url" content="https://heji.pro/">
+<meta property="og:image" content="https://heji.pro/assets/shots/workbench.webp">
+<meta name="theme-color" content="#f7f8fd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0e18" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/site.js"></script>
+<link rel="stylesheet" href="/tokens.css">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="/" aria-label="Heji 合己"><img class="logo-light" src="/assets/brand/heji-logo-light.webp" alt="Heji 合己" width="112" height="28"><img class="logo-dark" src="/assets/brand/heji-logo-dark.webp" alt="Heji 合己" width="112" height="28"></a>
+  <nav class="nav" aria-label="页面导航"><a href="#why">特色</a><a href="#scenes">场景</a><a href="#install">安装</a><a href="#log">更新</a></nav>
+  <a class="lang" href="/en/" hreflang="en" lang="en" aria-label="切换到英文"><span class="on">中</span><span>EN</span></a>
+  <a class="gh" href="https://github.com/qschen86/pi-agent">GitHub</a>
+</div></header>
+
+<main id="main">
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <p class="badge">v0.1.15 · 2026-12-09 发布</p>
+    <h1><span class="line-a">越用越合你心意的</span><span class="line-b">多 Agent 工作台</span></h1>
+    <p class="lead">多 Agent 工具大多是给程序员写代码的。合己把 Claude Code、Codex、Pi 等多个 Agent 聚合起来，帮你处理工作和生活里的事——不用懂代码。</p>
+    <div class="cta"><a class="btn primary" href="#install">安装到 Mac</a><a class="btn ghost" href="#why">看看有什么不同</a></div>
+    <p class="fine">免费开源 · 装在你自己的电脑上 · 用你已有的 Agent 订阅</p>
+  </div>
+  <div class="hero-media">
+    <div class="desk"><img src="/assets/shots/workbench.webp" alt="合己电脑端工作台" width="1280" height="800" fetchpriority="high"></div>
+    <div class="phone"><picture><source srcset="/assets/shots/phone-home-dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/shots/phone-home.webp" alt="合己手机端会话列表" width="390" height="844"></picture></div>
+  </div>
+</div></section>
+
+<section id="why" class="why"><div class="wrap">
+  <p class="eyebrow">为什么是合己</p>
+  <h2>同样是多 Agent，合己不是给写代码用的</h2>
+  <p class="sub">单个 Agent 一次只能用一个；多 Agent 工具能聚合，但面向程序员，交付的是代码。合己面向工作和生活里的日常事务。</p>
+  <div class="diffs">
+        <article class="diff">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/><path d="M8.5 8.5h7M8.5 11.5h4.5"/></svg></span>
+          <h3>不用懂代码</h3>
+          <p class="them"><b>编程类工具</b>面对的是终端、分支和代码改动。</p>
+          <p class="us"><b>合己</b>说人话就行，拿到的是能直接用的文档、表格、小工具和日程。</p>
+        </article>
+        <article class="diff">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5-8 4.5-8-4.5z"/><path d="M4 12l8 4.5 8-4.5"/><path d="M4 16.5L12 21l8-4.5"/></svg></span>
+          <h3>说一次，所有 Agent 都照做</h3>
+          <p class="them"><b>编程类工具</b>每个 Agent 各记各的，换一个就得重新交代。</p>
+          <p class="us"><b>合己</b>你的习惯和要求所有 Agent 共享；每轮自动检查有没有照做，没做到自动返工。</p>
+        </article>
+        <article class="diff">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.5-3.2 8.3-7.5 9.5-4.3-1.2-7.5-5-7.5-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg></span>
+          <h3>Agent 交的活有人把关</h3>
+          <p class="them"><b>编程类工具</b>好坏要你自己读代码判断。</p>
+          <p class="us"><b>合己</b>做的页面先自动验收好不好用；发给模型之前，先把隐私信息过滤掉。</p>
+        </article>
+  </div>
+  <div class="cmp"><h3 class="cmp-title" aria-hidden="true">和同类工具对比</h3><table>
+    <caption>和同类工具对比</caption>
+    <thead><tr><td></td><th scope="col">单一 Agent<small>Claude Code、Codex 等</small></th><th scope="col">多 Agent 编程工具<small>Orca、T3 Code、Herdr 等</small></th><th scope="col" class="us">合己</th></tr></thead>
+    <tbody><tr><th scope="row">多个 Agent 一处用</th><td>—</td><td>✓</td><td class="us">✓</td></tr><tr><th scope="row">给谁用</th><td>程序员</td><td>程序员</td><td class="us">不写代码的人也能用</td></tr><tr><th scope="row">交付什么</th><td>代码改动</td><td>代码、PR</td><td class="us">能直接用的文档、小工具、日程</td></tr><tr><th scope="row">所有 Agent 共享你的要求并自动检查</th><td>各记各的</td><td>—</td><td class="us">✓</td></tr><tr><th scope="row">交付前自动验收</th><td>—</td><td>—</td><td class="us">✓</td></tr></tbody>
+  </table>
+  <p class="note">依据各产品公开资料整理，核对于 2026-12-10。</p></div>
+</div></section>
+
+<section id="scenes" class="scenes"><div class="wrap">
+  <p class="eyebrow">主要场景</p>
+  <h2>工作和生活里，每天这样用</h2>
+  <div class="scene-grid">
+        <article class="scene">
+          <div class="shot"><img src="/assets/shots/phone-report.webp" alt="Agent 整理好的周报" width="390" height="844" loading="lazy" decoding="async"></div>
+          <div class="text"><h3>一句话交给 Agent 去办</h3><p>「把这周的会议记录整理成周报」——说完去忙别的，做完通知你，拿到的直接是能用的表格和文档。</p></div>
+        </article>
+        <article class="scene">
+          <div class="shot"><img src="/assets/shots/phone-tool.webp" alt="Agent 做好的家庭食谱本小工具" width="390" height="844" loading="lazy" decoding="async"></div>
+          <div class="text"><h3>给自己做个小工具</h3><p>家庭食谱本、记账本、练习题……说清楚要什么，做好放进产物库，点开就能用。</p></div>
+        </article>
+        <article class="scene">
+          <div class="shot"><img src="/assets/shots/phone-schedule.webp" alt="合己的日程页" width="390" height="844" loading="lazy" decoding="async"></div>
+          <div class="text"><h3>随口记下日程和待办</h3><p>「周五下午 3 点和同事过季度计划」——直接进日程，到点提醒你。</p></div>
+        </article>
+  </div>
+</div></section>
+
+<section class="agents"><div class="wrap agents-grid">
+  <div><p class="eyebrow">Agent</p><h2>聚合你已经在用的 Agent</h2><p class="sub">Claude Code、Codex 这些 Agent 照常用你自己的登录和订阅，合己把它们放到一处，还能拉进同一个群里协作。</p></div>
+  <ul class="agent-list"><li><img src="/assets/brand/claudecode.svg" alt="" width="22" height="22">Claude Code</li><li><img src="/assets/brand/codex.svg" alt="" width="22" height="22">Codex</li><li><span class="pi" aria-hidden="true">π</span>Pi</li><li><img src="/assets/brand/gemini.svg" alt="" width="22" height="22">Antigravity</li><li><img src="/assets/brand/qoder.svg" alt="" width="22" height="22">QoderCN</li></ul>
+</div></section>
+
+<section class="privacy" aria-label="隐私"><div class="wrap privacy-grid"><div class="p-card"><h3>装在你自己的电脑上</h3><p>不经过别人的服务器，也不连接维护者的线上实例。</p></div><div class="p-card"><h3>数据自己掌控</h3><p>会话、记忆、文件都留在你的电脑上，卸载软件也不会删掉。</p></div></div></section>
+
+<section id="install" class="install"><div class="wrap install-grid">
+  <div><p class="eyebrow">安装</p><h2>三条命令开始</h2>
+    <dl class="req">
+      <div><dt>Apple Silicon</dt><dd>芯片</dd></div>
+      <div><dt>macOS 15+</dt><dd>系统</dd></div>
+      <div><dt>16 GB</dt><dd>内存</dd></div>
+      <div><dt>40 GB</dt><dd>可用空间</dd></div>
+    </dl>
+    <p class="sub">打开后跟着向导设置密码、连接你的 Agent，完成第一个任务。</p></div>
+  <div class="code"><button type="button" class="copy" data-copied="已复制" data-failed="复制失败，请手动选中">复制</button><pre><code><span class="prompt">$ </span>brew tap qschen86/pi-agent
+<span class="prompt">$ </span>brew install qschen86/pi-agent/pi-agent
+<span class="prompt">$ </span>brew services start pi-agent
+<span class="prompt">$ </span>pi-agent open</code></pre></div>
+</div></section>
+
+<section id="log" class="log"><div class="wrap">
+  <p class="eyebrow">更新日志</p><h2>最近更新</h2>
+  <article class="release"><header><b>v0.1.15</b><span>2026-12-09 · 最新</span><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.15">在 GitHub 查看</a></header>
+    <ul><li>日程标题更干净：自动去掉「记录一下」「提醒我」这类口头语</li><li>修改日程标题时，保留你已经设好的提醒时间</li><li>群聊里能改文件的 Agent，交付的页面同样会被自动检查</li><li>设计规范可以一键导出，给其他设计和开发工具使用</li></ul></article>
+  <details class="older"><summary>更早的 13 个版本</summary><ul><li><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.14"><b>v0.1.14</b><span>2026-12-09</span></a></li><li><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.13"><b>v0.1.13</b><span>2026-12-07</span></a></li><li><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.12"><b>v0.1.12</b><span>2026-12-07</span></a></li><li><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.11"><b>v0.1.11</b><span>2026-12-06</span></a></li><li><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.10"><b>v0.1.10</b><span>2026-12-06</span></a></li><li><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.9"><b>v0.1.9</b><span>2026-12-05</span></a></li><li><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.8"><b>v0.1.8</b><span>2026-12-04</span></a></li><li><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.7"><b>v0.1.7</b><span>2026-12-02</span></a></li><li><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.6"><b>v0.1.6</b><span>2026-11-30</span></a></li><li><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.5"><b>v0.1.5</b><span>2026-11-30</span></a></li><li><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.4"><b>v0.1.4</b><span>2026-11-29</span></a></li><li><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.3"><b>v0.1.3</b><span>2026-11-23</span></a></li><li><a href="https://github.com/qschen86/pi-agent/releases/tag/v0.1.0"><b>v0.1.0</b><span>2026-11-19</span></a></li></ul></details>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap foot-row">
+  <a class="brand" href="/" aria-label="Heji 合己"><img class="logo-light" src="/assets/brand/heji-logo-light.webp" alt="" width="88" height="22"><img class="logo-dark" src="/assets/brand/heji-logo-dark.webp" alt="" width="88" height="22"></a>
+  <nav aria-label="开源信息"><a href="https://github.com/qschen86/pi-agent">GitHub 源码</a><a href="https://github.com/qschen86/homebrew-pi-agent">Homebrew Tap</a><a href="https://github.com/qschen86/pi-agent/blob/main/LICENSE">MIT 许可证</a></nav>
+  <small>官网内容对应开源版本 v0.1.15</small>
+</div></footer>
+</body>
+</html>
