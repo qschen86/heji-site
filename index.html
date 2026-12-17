@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="zh-CN" href="https://heji.pro/">
 <link rel="alternate" hreflang="en" href="https://heji.pro/en/">
 <link rel="alternate" hreflang="x-default" href="https://heji.pro/">
+<link rel="alternate" type="text/markdown" href="/index.md" title="给 Agent 的安装步骤">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Heji 合己">
 <meta property="og:locale" content="zh_CN">
@@ -120,7 +121,7 @@
 <section class="privacy" aria-label="隐私"><div class="wrap privacy-grid"><div class="p-card"><h3>装在你自己的电脑上</h3><p>不经过别人的服务器，也不连接维护者的线上实例。</p></div><div class="p-card"><h3>数据自己掌控</h3><p>会话、记忆、文件都留在你的电脑上，卸载软件也不会删掉。</p></div></div></section>
 
 <section id="install" class="install"><div class="wrap install-grid">
-  <div><p class="eyebrow">安装</p><h2>三条命令开始</h2>
+  <div><p class="eyebrow">安装</p><h2>四条命令开始</h2>
     <dl class="req">
       <div><dt>Apple Silicon</dt><dd>芯片</dd></div>
       <div><dt>macOS 15+</dt><dd>系统</dd></div>
@@ -128,10 +129,17 @@
       <div><dt>40 GB</dt><dd>可用空间</dd></div>
     </dl>
     <p class="sub">打开后跟着向导设置密码、连接你的 Agent，完成第一个任务。</p></div>
-  <div class="code"><button type="button" class="copy" data-copied="已复制" data-failed="复制失败，请手动选中">复制</button><pre><code><span class="prompt">$ </span>brew tap qschen86/pi-agent
+  <div class="install-side">
+    <div class="code" data-copy-box><button type="button" class="copy" data-copied="已复制" data-failed="复制失败，请手动选中">复制</button><pre><code data-copy-text><span class="prompt">$ </span>brew tap qschen86/pi-agent
 <span class="prompt">$ </span>brew install qschen86/pi-agent/pi-agent
 <span class="prompt">$ </span>brew services start pi-agent
 <span class="prompt">$ </span>pi-agent open</code></pre></div>
+    <div class="ask" data-copy-box>
+      <div class="ask-head"><h3>或者，让你的 Agent 帮你装</h3><button type="button" class="copy" data-copied="已复制" data-failed="复制失败，请手动选中">复制</button></div>
+      <p class="ask-note">把这句话发给 Claude Code、Codex 等 Agent：它会先检查这台 Mac 够不够条件，再一步步装好。</p>
+      <p class="ask-prompt" data-copy-text>按 https://heji.pro/index.md 里的「给 Agent 的安装步骤」，在这台 Mac 上安装合己：每一步先检查结果，条件不满足就停下告诉我。</p>
+    </div>
+  </div>
 </div></section>
 
 <section id="log" class="log"><div class="wrap">

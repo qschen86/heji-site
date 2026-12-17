@@ -140,6 +140,13 @@ h1 .line-b { background: var(--site-grad); -webkit-background-clip: text; backgr
 .code { position: relative; background: var(--color-code-bg); color: var(--color-code-text); border-radius: var(--radius-md); padding: var(--space-5) var(--space-5); box-shadow: var(--site-card-shadow); }
 .code pre { margin: 0; overflow-x: auto; font-family: var(--type-mono-font-family); font-size: var(--site-cell); line-height: 1.9; padding-right: 64px; }
 .code .prompt { opacity: .45; user-select: none; }
+/* 安装区右栏：命令框下面是「让 Agent 帮你装」，同一栏上下排，PC 和手机一致 */
+.install-side { display: grid; gap: var(--space-4); }
+.ask { background: var(--color-surface); border: 1px solid var(--site-line); border-radius: var(--radius-md); padding: var(--space-5); box-shadow: var(--site-card-shadow); }
+.ask-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.ask .copy { position: static; flex: none; border-color: var(--site-line-strong); background: var(--color-surface-alt); }
+.ask-note { margin: var(--space-2) 0 var(--space-3); font-size: var(--site-cell); color: var(--color-text-muted); }
+.ask-prompt { margin: 0; padding: var(--space-3) var(--space-4); border-radius: var(--radius-sm); background: var(--color-surface-alt); font-size: var(--site-cell); line-height: 1.7; overflow-wrap: anywhere; }
 .copy { position: absolute; top: var(--space-3); right: var(--space-3); min-height: 36px; padding: 0 14px; border-radius: var(--radius-pill); border: 1px solid color-mix(in srgb, var(--color-code-text) 22%, transparent); background: color-mix(in srgb, var(--color-code-text) 8%, transparent); color: inherit; font: inherit; font-size: var(--type-small-font-size); cursor: pointer; }
 
 /* 更新日志 */
@@ -164,8 +171,14 @@ h1 .line-b { background: var(--site-grad); -webkit-background-clip: text; backgr
 .foot nav a { min-height: 44px; display: inline-flex; align-items: center; }
 .foot small { width: 100%; font-size: var(--type-small-font-size); }
 
+/* 404：一屏居中，品牌 + 一句话 + 回首页 */
+.missing { min-height: 100vh; min-height: 100dvh; display: grid; align-items: center; background: var(--site-glow); }
+.missing .brand { display: inline-flex; margin-bottom: var(--space-6); }
+.missing h1 { font-size: var(--site-h2); margin-bottom: var(--space-2); }
+.missing .sub { margin-bottom: var(--space-5); }
+
 /* 网格子项允许收缩：长命令在代码框内横滑，不把整页撑宽 */
-.hero-grid > *, .install-grid > *, .agents-grid > *, .diffs > *, .scene-grid > * { min-width: 0; }
+.hero-grid > *, .install-grid > *, .install-side > *, .agents-grid > *, .diffs > *, .scene-grid > * { min-width: 0; }
 
 @media (min-width: 720px) {
   .privacy-grid { grid-template-columns: repeat(2, 1fr); }

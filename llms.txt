@@ -1,0 +1,18 @@
+# Heji 合己
+
+> Heji brings Claude Code, Codex, Pi and more together to handle everyday work and life — no coding needed. Free, open source, and runs on your own Mac.
+
+合己把 Claude Code、Codex、Pi 等多个 Agent 聚合起来，帮你处理工作和生活里的事——不用懂代码。免费开源，装在你自己的 Mac 上。
+
+Latest version: v0.1.21 (2026-12-16). Requirements: Apple Silicon, macOS 15+, 16 GB memory, 40 GB free disk.
+
+## Docs
+
+- [Heji overview and install steps for agents (English)](https://heji.pro/en/index.md): what Heji is, how it differs, requirements, and install steps an agent can run with pass conditions
+- [合己介绍与给 Agent 的安装步骤（中文）](https://heji.pro/index.md): 同上，中文版
+
+## Optional
+
+- [Source code](https://github.com/qschen86/pi-agent): MIT licensed
+- [Release notes for v0.1.21](https://github.com/qschen86/pi-agent/releases/tag/v0.1.21)
+- [Homebrew tap](https://github.com/qschen86/homebrew-pi-agent)

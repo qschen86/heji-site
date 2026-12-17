@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://heji.pro/en/">
 <link rel="alternate" hreflang="zh-CN" href="https://heji.pro/">
 <link rel="alternate" hreflang="x-default" href="https://heji.pro/">
+<link rel="alternate" type="text/markdown" href="/en/index.md" title="Install steps for agents">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Heji 合己">
 <meta property="og:locale" content="en_US">
@@ -120,7 +121,7 @@
 <section class="privacy" aria-label="Privacy"><div class="wrap privacy-grid"><div class="p-card"><h3>Runs on your own computer</h3><p>Nothing goes through someone else&#39;s server, and it never connects to the maintainer&#39;s instance.</p></div><div class="p-card"><h3>Your data stays yours</h3><p>Sessions, memory and files stay on your computer, even if you uninstall the app.</p></div></div></section>
 
 <section id="install" class="install"><div class="wrap install-grid">
-  <div><p class="eyebrow">Install</p><h2>Up and running in three commands</h2>
+  <div><p class="eyebrow">Install</p><h2>Up and running in four commands</h2>
     <dl class="req">
       <div><dt>Apple Silicon</dt><dd>Chip</dd></div>
       <div><dt>macOS 15+</dt><dd>System</dd></div>
@@ -128,10 +129,17 @@
       <div><dt>40 GB</dt><dd>Free space</dd></div>
     </dl>
     <p class="sub">Then follow the setup guide to set a password, connect your agents and finish your first task.</p></div>
-  <div class="code"><button type="button" class="copy" data-copied="Copied" data-failed="Copy failed, please select the text">Copy</button><pre><code><span class="prompt">$ </span>brew tap qschen86/pi-agent
+  <div class="install-side">
+    <div class="code" data-copy-box><button type="button" class="copy" data-copied="Copied" data-failed="Copy failed, please select the text">Copy</button><pre><code data-copy-text><span class="prompt">$ </span>brew tap qschen86/pi-agent
 <span class="prompt">$ </span>brew install qschen86/pi-agent/pi-agent
 <span class="prompt">$ </span>brew services start pi-agent
 <span class="prompt">$ </span>pi-agent open</code></pre></div>
+    <div class="ask" data-copy-box>
+      <div class="ask-head"><h3>Or ask your agent</h3><button type="button" class="copy" data-copied="Copied" data-failed="Copy failed, please select the text">Copy</button></div>
+      <p class="ask-note">Send this to Claude Code, Codex or another agent. It checks whether this Mac qualifies, then installs step by step.</p>
+      <p class="ask-prompt" data-copy-text>Follow the &quot;Install steps for agents&quot; in https://heji.pro/en/index.md to install Heji on this Mac. Check the result of each step, and stop and tell me if a requirement isn&#39;t met.</p>
+    </div>
+  </div>
 </div></section>
 
 <section id="log" class="log"><div class="wrap">
