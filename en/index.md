@@ -44,7 +44,7 @@ Based on each product's public information, checked on 2026-12-10.
 
 ## How it fits into your day
 
-- **Hand it off in one sentence**: "Turn this week's meeting notes into a weekly report." Go do something else — you'll be notified when it's done, with tables and documents ready to use.
+- **Hand it off in one sentence**: "Make a weekly report from this week's meeting notes." Go do something else — you'll be notified when it's done, with tables and documents ready to use.
 - **Build yourself a small tool**: A family recipe planner, an expense tracker, practice quizzes… Describe what you want, and it lands in your library ready to open.
 - **Jot down plans and to-dos**: "Quarterly plan review with the team, Friday 3 pm." It goes straight into your calendar with a reminder.
 
